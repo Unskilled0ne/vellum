@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `vellum` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # vellum
 
 **A tamper-evident audit log that proves — in CI — it catches every edit, deletion, reorder and splice, and locates it.**
